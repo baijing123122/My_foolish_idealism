@@ -1,8 +1,0 @@
-[submodule "Leg"]
-	path = Leg
-	url = https://github.com/baijing123122/Leg.git
-	branch = main
-[submodule "Four_Wheel"]
-	path = Four_Wheel
-	url = https://github.com/baijing123122/Four_Wheel.git
-	branch = main
